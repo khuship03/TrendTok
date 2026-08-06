@@ -24,8 +24,8 @@ TrendTok is an innovative project designed to inspire content creators by genera
 
 1. Clone the repository:
    ```bash
-   $ git clone https://github.com/srivarshan-s/TikTok-Trend-Fusion.git
-   $ cd TikTok-Trend-Fusion
+   $ git clone git clone https://github.com/khuship03/TrendTok.git
+   $ cd TrendTok
    ```
 
 2. Install the required dependencies:
